@@ -586,6 +586,9 @@ WHERE Order_Status = 'Delivered';
 -- Q7. Find the average Avg_Rating of Electronics products.
 
 SELECT
+	AVG(Avg_Rating) AS avg_of_electronic
+FROM products
+WHERE Category = 'Electronics';
 
 -- Q8. Count customers in each State.
 
