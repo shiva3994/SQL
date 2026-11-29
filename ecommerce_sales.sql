@@ -608,7 +608,11 @@ GROUP BY Order_Status;
 
 -- Q10. Find total revenue for each Payment_Mode.
 
-
+SELECT
+	Payment_Mode,
+	SUM(Total_Amount) AS Total_revenue
+FROM sales
+GROUP BY Payment_Mode;
 
 -- Q11. Find the average product price per Category, rounded to 2 decimals.
 
