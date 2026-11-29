@@ -571,7 +571,10 @@ FROM customers;
 
 -- Q5. Show COUNT(*) and COUNT(Rating) from sales together. Why are they different?
 
-
+SELECT
+	COUNT(*) AS count_n,
+	COUNT(Rating) AS count_rating
+FROM sales;
 
 -- Q6. Find the total revenue from Delivered orders only.
 
