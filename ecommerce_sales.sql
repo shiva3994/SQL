@@ -600,7 +600,11 @@ GROUP BY State;
 
 -- Q9. Count orders for each Order_Status.
 
-
+SELECT
+	Order_Status,
+	COUNT(*) AS count_of_status
+FROM sales
+GROUP BY Order_Status;
 
 -- Q10. Find total revenue for each Payment_Mode.
 
