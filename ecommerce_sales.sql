@@ -578,11 +578,14 @@ FROM sales;
 
 -- Q6. Find the total revenue from Delivered orders only.
 
-
+SELECT
+	SUM(Total_Amount) AS total_revenue
+FROM sales
+WHERE Order_Status = 'Delivered';
 
 -- Q7. Find the average Avg_Rating of Electronics products.
 
-
+SELECT
 
 -- Q8. Count customers in each State.
 
