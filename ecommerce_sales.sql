@@ -558,20 +558,61 @@ FROM sales;
 
 -- Q3. Find the average Selling_Price of products.
 
-
+SELECT
+	AVG(Selling_Price) AS avg_selling_price
+FROM products;
 
 -- Q4. Find the minimum and maximum customer Age in one query.
+
+SELECT
+	MIN(Age) AS Min_age,
+	MAX(Age) AS Max_age
+FROM customers;
+
 -- Q5. Show COUNT(*) and COUNT(Rating) from sales together. Why are they different?
+
+
+
 -- Q6. Find the total revenue from Delivered orders only.
+
+
+
 -- Q7. Find the average Avg_Rating of Electronics products.
+
+
+
 -- Q8. Count customers in each State.
+
+
+
 -- Q9. Count orders for each Order_Status.
+
+
+
 -- Q10. Find total revenue for each Payment_Mode.
+
+
+
 -- Q11. Find the average product price per Category, rounded to 2 decimals.
+
+
+
 -- Q12. Find the cheapest and costliest product for each Brand.
+
+
+
 -- Q13. Count customers for each Customer_Tier and Gender combination.
+
+
+
 -- Q14. Show states that have more than 4000 customers (HAVING).
+
+
+
 -- Q15. Show brands that have more than 50 products.
+
+
+
 -- Q16. Show payment modes whose total revenue is above 1 crore (10000000).
 -- Q17. Count Delivered orders per state and show only states with more than 20000 (use both WHERE and HAVING).
 -- Q18. Find total revenue for each year (use YEAR(Order_Date)).
