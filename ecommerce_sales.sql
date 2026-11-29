@@ -592,7 +592,11 @@ WHERE Category = 'Electronics';
 
 -- Q8. Count customers in each State.
 
-
+SELECT
+	State,
+	COUNT(*) count_per_state
+FROM customers
+GROUP BY State;
 
 -- Q9. Count orders for each Order_Status.
 
