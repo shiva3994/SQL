@@ -616,7 +616,11 @@ GROUP BY Payment_Mode;
 
 -- Q11. Find the average product price per Category, rounded to 2 decimals.
 
-
+SELECT
+	Category,
+	ROUND(AVG(Selling_Price),2) AS avg_price
+FROM products
+GROUP BY Category;
 
 -- Q12. Find the cheapest and costliest product for each Brand.
 
