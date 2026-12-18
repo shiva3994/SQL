@@ -639,7 +639,13 @@ GROUP BY Customer_Tier;
 
 -- Q14. Show states that have more than 4000 customers (HAVING).
 
-
+SELECT
+	State,
+	COUNT(*) AS Customer_count
+FROM customers
+GROUP BY State
+HAVING COUNT(*) > 4000
+ORDER BY COUNT(*);
 
 -- Q15. Show brands that have more than 50 products.
 
