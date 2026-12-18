@@ -645,11 +645,17 @@ SELECT
 FROM customers
 GROUP BY State
 HAVING COUNT(*) > 4000
-ORDER BY COUNT(*);
+ORDER BY COUNT(*) ASC;
 
 -- Q15. Show brands that have more than 50 products.
 
-
+SELECT
+	Brand,
+	COUNT(*) product_count
+FROM products
+GROUP BY Brand
+HAVING COUNT(*) > 50
+ORDER BY COUNT(*) DESC;
 
 -- Q16. Show payment modes whose total revenue is above 1 crore (10000000).
 -- Q17. Count Delivered orders per state and show only states with more than 20000 (use both WHERE and HAVING).
