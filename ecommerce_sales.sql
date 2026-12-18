@@ -631,7 +631,11 @@ FROM products;
 
 -- Q13. Count customers for each Customer_Tier and Gender combination.
 
-
+SELECT
+	Customer_Tier,
+	COUNT(*) AS Customer_count
+FROM customers
+GROUP BY Customer_Tier;
 
 -- Q14. Show states that have more than 4000 customers (HAVING).
 
