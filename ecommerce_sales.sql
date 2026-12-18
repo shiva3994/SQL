@@ -624,7 +624,10 @@ GROUP BY Category;
 
 -- Q12. Find the cheapest and costliest product for each Brand.
 
-
+SELECT
+	MIN(Selling_Price) AS Cheapest_product,
+	MAX(Selling_Price) AS Costilest_product
+FROM products;
 
 -- Q13. Count customers for each Customer_Tier and Gender combination.
 
